@@ -1,7 +1,3 @@
-## Hi there 👋, I'm Dhwani
-Analyst
-
-
 🌱 **Hi, I'm Dhwani.**
 
 I'm a data analyst who likes finding out why the numbers moved.
