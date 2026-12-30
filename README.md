@@ -3,8 +3,12 @@ Analyst
 
 
 
-- 🌱 I’m using **Power BI, Python, SQL, Excel**.
-- 🌱 I'm learning **Figma, Agile**.
+- 🌱 **Hi, I'm Dhwani.**
+
+I'm a data analyst who likes finding out why the numbers moved.
+
+I work mainly with SQL, Power BI and Python, and have built reporting for clients including Daikin and UNICEF. Here you'll find my projects, from transport and sales dashboards to an ongoing study of what drives engagement on Instagram.
+
 - 📫 How to reach me: dhwanithakkar2000@gmail.com
 
 ## Connect with me:
